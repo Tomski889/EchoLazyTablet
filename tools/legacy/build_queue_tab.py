@@ -5,7 +5,7 @@ the built canvases and tab icon (for tools/preview_tab.py) and src/generated/que
 Never modifies the game folder (see install_tab.py).
 
 Same approach as Echo Arcade's ARCADE tab (kotorvr/echo-arcade, built on
-heisthecat31/Doom-on-EchoVR's tablet tools). Everything is drawn from the game's own
+nmdurkee/Doom-on-EchoVR's tablet tools). Everything is drawn from the game's own
 tablet art: the tab icon is the stock tab frame with Echo's join glyph, the page uses the
 stock card frames, button bar, icon tiles and text colours.
 

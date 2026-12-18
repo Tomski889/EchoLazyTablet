@@ -9,7 +9,7 @@
 //     Echo Arena request to EchoLazyTablet.ini so ours match the game's exactly.
 //
 // The tablet runtime (canvas discovery, page switching, native button gating and event
-// dispatch) follows Echo Arcade (kotorvr/echo-arcade), which follows heisthecat31/Doom-on-EchoVR.
+// dispatch) follows Echo Arcade (kotorvr/echo-arcade), which follows nmdurkee/Doom-on-EchoVR.
 //
 // Addresses are for echovr.exe timestamp 1683152886 and are verified at startup.
 //   0x16afc0  FindMatch(netgame, FindParams*)  the FindMatch node's action; copies the
