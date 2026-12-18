@@ -109,6 +109,6 @@ Building
                                canvases and component tables
   tools\legacy\                the first build/install scripts (need unlicensed third-party tools)
 
-Credits: the tablet approach and addresses follow kotorvr/echo-arcade and nmdurkee/Doom-on-EchoVR.
+Credits: the tablet approach and addresses follow kotorvr/echo-arcade and Doom on EchoVR by babs- (https://github.com/nmdurkee/Doom-on-EchoVR).
 MinHook (BSD-2) in vendor\minhook. The installer bundles Python, Tcl/Tk, Pillow, python-zstandard
 and texture2ddecoder; licences in THIRD_PARTY_NOTICES.txt.
